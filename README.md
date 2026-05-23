@@ -20,7 +20,7 @@ A luxury perfume e-commerce web application built with React, Vite, and Tailwind
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/aura-perfume.git
+   git clone  https://github.com/jeremyabiera72-cmd/Arvius-Perfume.git
    cd aura-perfume
    ```
 
