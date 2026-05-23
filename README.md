@@ -1,20 +1,48 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Aura Perfume
 
-# Run and deploy your AI Studio app
+A luxury perfume e-commerce web application built with React, Vite, and Tailwind CSS. Featuring smooth page transitions, beautiful UI, and an elegant shopping experience.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/43a4ff9f-65a1-4f71-a516-2308226ac3e7
+- 🌟 Elegant and modern UI design tailored for luxury products.
+- ✨ Smooth page transitions using Framer Motion.
+- 📱 Fully responsive layout for mobile and desktop.
+- ⚡ Lightning-fast development and build times with Vite.
+- 🎨 Styled with Tailwind CSS for high customizability.
 
-## Run Locally
+## Getting Started
 
-**Prerequisites:**  Node.js
+### Prerequisites
+- Node.js (v18 or higher)
+- npm
 
+### Installation
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/aura-perfume.git
+   cd aura-perfume
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## Tech Stack
+- React 19
+- React Router DOM v7
+- Framer Motion
+- Tailwind CSS
+- Vite
+- TypeScript
